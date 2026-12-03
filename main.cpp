@@ -39,20 +39,34 @@ void arithmetic_sum() {
     (void)total;
 }
 
+void factorial_sum() {
+    int acc = 0;
+    int fact = 1;
+    for (int i = 1; i <= 6; ++i) { fact *= i; acc += fact; }
+    (void)acc;
+}
+
+void reverse_text() {
+    std::string text = "signal";
+    std::string rev;
+    for (std::size_t i = text.size(); i > 0; --i) rev += text[i - 1];
+    (void)rev;
+}
+
 extern "C" int hidden_maple();
-extern "C" void quiet_harbor();
-extern "C" void cedar_fjord();
-extern "C" void eager_cove();
-extern "C" void golden_kite();
+extern "C" void still_marble();
+extern "C" void silver_canyon();
+extern "C" void noble_cove();
 
 int main() {
     swap_values();
     sum_odds();
     sort_small();
     arithmetic_sum();
-    quiet_harbor();
-    cedar_fjord();
-    eager_cove();
-    golden_kite();
+    factorial_sum();
+    reverse_text();
+    still_marble();
+    silver_canyon();
+    noble_cove();
     return hidden_maple();
 }
