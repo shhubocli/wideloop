@@ -1,15 +1,6 @@
 #include <string>
 #include <vector>
 
-void swap_values() {
-    int a = 5, b = 11;
-    int tmp = a;
-    a = b;
-    b = tmp;
-    (void)a;
-    (void)b;
-}
-
 void sum_odds() {
     int acc = 0;
     for (int i = 1; i <= 10; ++i) {
@@ -54,19 +45,20 @@ void reverse_text() {
 }
 
 extern "C" int hidden_maple();
-extern "C" void still_marble();
-extern "C" void silver_canyon();
-extern "C" void noble_cove();
+extern "C" void sable_lantern();
+extern "C" void misty_crescent();
+extern "C" void hidden_meadow();
+extern "C" void cedar_canyon();
 
 int main() {
-    swap_values();
     sum_odds();
     sort_small();
     arithmetic_sum();
     factorial_sum();
     reverse_text();
-    still_marble();
-    silver_canyon();
-    noble_cove();
+    sable_lantern();
+    misty_crescent();
+    hidden_meadow();
+    cedar_canyon();
     return hidden_maple();
 }
